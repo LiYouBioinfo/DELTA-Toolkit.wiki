@@ -9,4 +9,4 @@ Email subject: **[DELTA] Requesting a copy of DELTA toolkit.**
 Please also include your name and the institute/company in the email body. 
 
 Or click the link below for the email template: 
-<a href="mailto:you.li@126.com?subject=[DELTA]%20Requesting%20a%20copy%20of%20DELTA%20toolkit.">Email to you.li for a copy of DELTA toolkit</a>
+<a href="mailto:you.li@hitgen.com?subject=[DELTA]%20Requesting%20a%20copy%20of%20DELTA%20toolkit."&body=Name:%20Company/Institute>Email to you.li for a copy of DELTA toolkit</a>
