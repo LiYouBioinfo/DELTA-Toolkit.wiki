@@ -1,3 +1,12 @@
 Welcome to the DELTA-Toolkit wiki!
 
-<a href="mailto:haorooms@126.com?subject=The%20subject%20of%20the%20mail">给haorooms发送邮件</a>
+* Requesting a copy of DELTA toolkit
+
+Please send an email to you.li at hitgen.com with the following information to request a copy of the toolkit. Failed to include the correct information may lead to delayed response.
+
+Email subject: [DELTA] Requesting a copy of DELTA toolkit.
+
+Please also include your name and the institute/company in the email body. 
+
+
+<a href="mailto:you.li@126.com?subject=[DELTA]%20Requesting%20a%20copy%20of%20DELTA%20toolkit.">Email to you.li for a copy of DELTA toolkit</a>
