@@ -17,6 +17,7 @@ Company/Institute：XXXXXX
 Or click the link below for the email template: 
 <a href="mailto:you.li@hitgen.com?subject=[DELTA]%20Requesting%20a%20copy%20of%20DELTA%20toolkit.&body=Name:%0d%0aCompany/Institute">Requesting for a copy of DELTA toolkit</a>
 
-
+# DELTA toolkit installation and prerequisite
+# User manual
 # FAQs (or report a bug)
 Please check the issue page before posting. https://github.com/LiYouBioinfo/DELTA-Toolkit/issues
