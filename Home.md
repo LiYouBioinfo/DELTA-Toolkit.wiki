@@ -5,9 +5,13 @@ Welcome to the DELTA-Toolkit wiki!
 Please send an email to you.li at hitgen.com with the following information to request a copy of the toolkit. Failed to include the correct information may lead to delayed response.
 
 An example email should be like...
+
 Subject: **[DELTA] Requesting a copy of DELTA toolkit.**
+
 Body:
+
 Name: XXXX
+
 Company/Institute：XXXXXX
 
 Or click the link below for the email template: 
