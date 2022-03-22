@@ -1,10 +1,11 @@
 Welcome to the DELTA toolkit wiki!
 
 Please note that DELTA toolkit is only compatible for analyzing HitGen DNA-encoded libraries. Other designs with different codon arrangement/length may not compatible. Learn more about HitGen's self-serve product [OpenDEL&reg;](https://www.hitgen.com/en/capabilities-details-21.html)
-[OpenDEL](https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/OpenDEL.png)
+
+![OpenDEL](https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/OpenDEL.png)
 
 # HitGen DEL DNA tag design
-[HitGen DEL DNA tag design](https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/HitGenDEL_tag.PNG)
+![HitGen DEL DNA tag design](https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/HitGenDEL_tag.PNG)
 
 # DEL data analysis workflow 
 A detailed description about the data analysis workflow and algorithms behind the toolkit, can be found in the supplementary data ([link](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkac173/6548408#340466457)) section of the published manuscript (doi: 10.1093/nar/gkac173).
