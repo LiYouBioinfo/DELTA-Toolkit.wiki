@@ -27,7 +27,8 @@ Or click the link below for the email template:
 ### Install cutadapt via pip
 > $	pip install --user --upgrade cutadapt
 
-### Install java JDK1.8 (Use the following command with caution. You may want to customize the installation.)
+### Install java JDK1.8 
+Use the following command with caution. You may want to customize the installation.
 > $	yum install java-1.8.0-openjdk* -y
 
 ### Install R version 3.4.1 or higher
