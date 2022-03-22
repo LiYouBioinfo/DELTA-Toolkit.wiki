@@ -55,7 +55,7 @@ $ java -jar DEL_AnalysisToolkit_NAR.jar prep -f demo.spapb -o ./ -s demo
 ```
 
 # Run project module
-**project** module takes the project path as the input, and run the sequence analysis and feature identification for all samples in-parallel. The project path is indicated as the standard output after submitting the prep command (i.e., **Project default directory has been set to _./demo_2022032212_**)
+**project** module takes the project path as the input, and run the sequence analysis and feature identification for all samples in-parallel. The project path is indicated as the standard output after submitting the prep command (i.e., \"[2022/03/22 12:33:16]   **Project default directory has been set to _./demo_2022032212_**\")
 
 ```
 $ java -jar DEL_AnalysisToolkit_NAR.jar project -proj demo_2022032212/
@@ -86,5 +86,13 @@ $ java -jar DEL_AnalysisToolkit_NAR.jar project -proj demo_2022032212/
 [2022/03/22 16:39:31]   Running PolyO calculator
 [2022/03/22 16:39:39]   Running PolyO calculator done
 ```
+
+The information given in the standard output indicates the running status for each sample. For example, 
+```
+[2022/03/22 16:38:03]   2R1D2D
+[2022/03/22 16:38:03]   2D1D2D
+[2022/03/22 16:38:18]   2D2R2D
+```
+indicates that on 2022/03/22 16:38:03, one of the sample changed its status so that Sample 1 (changed from **2R**1D2D to **2D**1D2D) is currently running step 2 (decoder), Sample 2 (2D**1D**2D) just finished running step 1 (cutadapt), and Sample 3 (2D1D**2D**) finished running step 2 (decoder). Then on 16:38:18, Sample 2 changed its status from Step 1 to Step 2 (1D -> 2R). The status can be "R" for running, "D" for done, and "T" for terminated with error. 
 
 # Run runScenario.sh
