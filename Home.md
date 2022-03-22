@@ -1,14 +1,15 @@
 Welcome to the DELTA toolkit wiki!
 
+# Note
 Please note that DELTA toolkit is only compatible for analyzing HitGen DNA-encoded libraries. Other designs with different codon arrangement/length are not extensively tested and thus may not be compatible.
-
-### HitGen DEL DNA tag design
-HitGen DEL DNA tag consists of an upstream and downstream conserved region (for downstream PCR and sequencing prep) and a coding region. Below is an example of a 3-cycle DEL, with cycle-1, cycle-2, and cycle-3 codons represented in red, green and blue, respectively. The library codon is ligated after cycle-3 codon. A single stranded Unique Molecule Identifier region is also included. The overhang region (2 bp) that connects the codons are omitted here.
-<img src="https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/HitGenDEL_tag.PNG" width="800" />
 
 ### HitGen's OpenDEL&reg; product is directly compatible with the DELTA toolkit
 **HitGen offers self-serve product named OpenDEL&reg;. Learn more about the [OpenDEL&reg;](https://www.hitgen.com/en/capabilities-details-21.html) product.**
 <img src="https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/OpenDEL.png" width="800" />
+
+### HitGen DEL DNA tag design
+HitGen DEL DNA tag consists of an upstream and downstream conserved region (for downstream PCR and sequencing prep) and a coding region. Below is an example of a 3-cycle DEL, with cycle-1, cycle-2, and cycle-3 codons represented in red, green and blue, respectively. The library codon is ligated after cycle-3 codon. A single stranded Unique Molecule Identifier region is also included. The overhang region (2 bp) that connects the codons are omitted here.
+<img src="https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/HitGenDEL_tag.PNG" width="800" />
 
 # DEL data analysis workflow 
 A detailed description about the data analysis workflow and algorithms behind the toolkit, can be found in the supplementary data ([link](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkac173/6548408#340466457)) section of the published manuscript (doi: 10.1093/nar/gkac173).
