@@ -67,3 +67,9 @@ Command line options for individual modules can be viewed using the following co
 $ java -jar DEL_AnalysisToolkit_NAR.jar [module_name] -help
 ```
 
+# Process the selection data using wrapper scripts (much easier to use)
+1. prep module
+2. project module
+3. runScenario.sh
+
+# Process the selection data individually
