@@ -25,7 +25,7 @@ $ cat /path/to/sample1/fastq/librarylist.txt
 
 and another file indicating the use of batch codons (default off, as shown below).
 ```
-$ cat /path/to/sample1/fastq/librarylist.txt
+$ cat /path/to/sample1/fastq/librarylist.expID.txt
 0
 0
 0
@@ -34,8 +34,55 @@ $ cat /path/to/sample1/fastq/librarylist.txt
 
 Please note that the number of lines these two files has to match with each other.
 
-
-
 # Run prep module
+
+**prep** module takes the *.spa file as an input. It searches for librarylist.txt and librarylist.expID.txt in all folders listed in the *.spa file. The manual is shown below.
+```
+$ java -jar DEL_AnalysisToolkit_NAR.jar prep -help
+usage: prep [-f <arg>] [-help] [-o <arg>] [-s <arg>] [-x <arg>]
+ -f <arg>   filelist for all samples
+ -help      print this message
+ -o <arg>   project default output directory
+ -s <arg>   screenID
+ -x <arg>   multipliers for multithreads
+```
+
+To run prep, simply specify -f, -o, and -s options. It then prepares all folders and files needed for the **project** module.
+```
+$ java -jar DEL_AnalysisToolkit_NAR.jar prep -f demo.spapb -o ./ -s demo
+[2022/03/22 12:33:16]   Project default directory has been set to ./demo_2022032212
+[2022/03/22 12:33:16]   Preparing data analysis files
+```
+
 # Run project module
+```
+$ java -jar DEL_AnalysisToolkit_NAR.jar project -proj demo_2022032212/
+[2022/03/22 16:34:30]   Writing all downstream commands into /data3/youli_test/DELTA_toolkit_manual/workshop_NAR/demo_2022032212/Analysis/ProjectSummary_202203221201/runScenario.sh
+[2022/03/22 16:34:30]   Running Builder.
+[2022/03/22 16:34:30]   Reading library files.
+[2022/03/22 16:34:30]   Building index.
+[2022/03/22 16:34:48]   Writing index to disk.  
+[2022/03/22 16:35:09]   Job done with ErrorCode=0
+[2022/03/22 16:35:58]   ----1R
+[2022/03/22 16:35:58]   ----1D
+[2022/03/22 16:36:05]   1R--1D
+[2022/03/22 16:36:05]   1D--1D
+[2022/03/22 16:36:15]   1D1R1D
+[2022/03/22 16:36:15]   1D1D1D
+[2022/03/22 16:37:39]   1D1D2R
+[2022/03/22 16:37:39]   1D1D2D
+[2022/03/22 16:38:03]   2R1D2D
+[2022/03/22 16:38:03]   2D1D2D
+[2022/03/22 16:38:18]   2D2R2D
+[2022/03/22 16:38:18]   2D2D2D
+[2022/03/22 16:38:46]   2D2D3R
+[2022/03/22 16:38:46]   2D2D3D
+[2022/03/22 16:39:06]   3R2D3D
+[2022/03/22 16:39:06]   3D2D3D
+[2022/03/22 16:39:31]   3D3R3D
+[2022/03/22 16:39:31]   3D3D3D
+[2022/03/22 16:39:31]   Running PolyO calculator
+[2022/03/22 16:39:39]   Running PolyO calculator done
+```
+
 # Run runScenario.sh
