@@ -3,7 +3,14 @@ Welcome to the DELTA toolkit wiki!
 # DEL data analysis workflow 
 A detailed description about the data analysis workflow and algorithms behind the toolkit, can be found in the supplementary data ([link](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkac173/6548408#340466457)) section of the published manuscript (doi: 10.1093/nar/gkac173).
 
-The DEL selection data can be proceed using the following modules in a linear fashion for each sample (builder -> cutadapt -> decoder -> molcal -> polyo -> grouping -> scenario -> dwcube -> dwcut -> dwdist), or be processed in a parallel-fashion using wrapper script (prep -> project -> runScenario.sh). See below for an overview of the complete workflow.
+The DEL selection data can be proceed using the following modules in a linear fashion for each sample (builder -> cutadapt -> decoder -> molcal -> polyo -> grouping -> scenario -> dwcube -> dwcut -> dwdist), or be processed in a parallel-fashion using wrapper script (prep -> project -> runScenario.sh). 
+
+### Process the selection data using wrapper scripts (much easier to use)
+[run as an integrated pipeline](https://github.com/LiYouBioinfo/DELTA-Toolkit/wiki/run-as-an-integrated-pipeline)
+
+### Process the selection data individually
+
+See below for an overview of the complete workflow.
 
 ![DEL data analysis workflow](https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/DELTA_toolkit.workflow.png)
 
@@ -67,7 +74,3 @@ Command line options for individual modules can be viewed using the following co
 $ java -jar DEL_AnalysisToolkit_NAR.jar [module_name] -help
 ```
 
-# Process the selection data using wrapper scripts (much easier to use)
-[run as an integrated pipeline](https://github.com/LiYouBioinfo/DELTA-Toolkit/wiki/run-as-an-integrated-pipeline)
-
-# Process the selection data individually
