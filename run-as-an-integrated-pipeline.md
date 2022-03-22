@@ -1,5 +1,18 @@
 # Preparing the input files
-Prepare two file that contains the list of DEL structure files (preferrably the absolute path). For more information about the DEL structure file, please refer to this [section](https://github.com/LiYouBioinfo/DELTA-Toolkit/wiki#hitgen-del-structure-file-specification).
+
+### Prepare sample files
+
+The FastQ samples (*.fastq) for each DEL sample should be put inside each folder. A file that lists the **[S]**ample ID, sample **[P]**ath, and sample **[A]**bbreviation should be created in a tab-delimited text file (namely spa file). An example is shown below...
+
+```
+$ cat demo.spapb
+Sample1   /path/to/sample1/fastq/   S1
+Sample2   /path/to/sample2/fastq/   S2
+Sample3   /path/to/sample3/fastq/   S3
+```
+
+### Prepare DEL structure files
+Prepare two files that contain the list of DEL structure files (preferrably the absolute path). For more information about the DEL structure file, please refer to this [section](https://github.com/LiYouBioinfo/DELTA-Toolkit/wiki#hitgen-del-structure-file-specification).
 
 An example file for that is...
 ```
@@ -20,6 +33,8 @@ $ cat librarylist.txt
 ```
 
 Please note that the number of lines these two files has to match with each other.
+
+
 
 # Run prep module
 # Run project module
