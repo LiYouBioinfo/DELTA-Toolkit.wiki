@@ -68,6 +68,6 @@ $ java -jar DEL_AnalysisToolkit_NAR.jar [module_name] -help
 ```
 
 # Process the selection data using wrapper scripts (much easier to use)
-run as an integrated pipeline
+[run as an integrated pipeline](https://github.com/LiYouBioinfo/DELTA-Toolkit/wiki/run-as-an-integrated-pipeline)
 
 # Process the selection data individually
