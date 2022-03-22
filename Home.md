@@ -4,7 +4,7 @@ Welcome to the DELTA toolkit wiki!
 Please note that DELTA toolkit is only compatible for analyzing HitGen DNA-encoded libraries. Other designs with different codon arrangement/length are not extensively tested and thus may not be compatible.
 
 ### HitGen's OpenDEL&reg; product is directly compatible with the DELTA toolkit
-**HitGen offers self-serve product named OpenDEL&reg;. Learn more about the [OpenDEL&reg;](https://www.hitgen.com/en/capabilities-details-21.html) product.**
+**HitGen offers self-serve product named OpenDEL&reg;. Learn more about the OpenDEL&reg; product by clicking [this link](https://www.hitgen.com/en/capabilities-details-21.html).**
 <img src="https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/OpenDEL.png" width="800" />
 
 ### HitGen DEL DNA tag design
