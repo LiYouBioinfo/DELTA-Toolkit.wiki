@@ -1,3 +1,5 @@
+Users are recommended to process their data using this three-step command lines to avoid tedious process of providing input/output information for each module. 
+
 # Preparing the input files
 
 ### Prepare sample files
