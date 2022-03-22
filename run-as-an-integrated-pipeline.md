@@ -55,9 +55,11 @@ $ java -jar DEL_AnalysisToolkit_NAR.jar prep -f demo.spapb -o ./ -s demo
 ```
 
 # Run project module
+**project** module takes the project path as the input, and run the sequence analysis and feature identification for all samples in-parallel. The project path is indicated as the standard output after submitting the prep command (i.e., **Project default directory has been set to _./demo_2022032212_**)
+
 ```
 $ java -jar DEL_AnalysisToolkit_NAR.jar project -proj demo_2022032212/
-[2022/03/22 16:34:30]   Writing all downstream commands into /data3/youli_test/DELTA_toolkit_manual/workshop_NAR/demo_2022032212/Analysis/ProjectSummary_202203221201/runScenario.sh
+[2022/03/22 16:34:30]   Writing all downstream commands into demo_2022032212/Analysis/ProjectSummary_202203221201/runScenario.sh
 [2022/03/22 16:34:30]   Running Builder.
 [2022/03/22 16:34:30]   Reading library files.
 [2022/03/22 16:34:30]   Building index.
