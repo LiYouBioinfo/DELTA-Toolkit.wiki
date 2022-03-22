@@ -1,11 +1,8 @@
-Welcome to the DELTA-Toolkit wiki!
-
-* Package overview
+Welcome to the DELTA toolkit wiki!
 
 # Package overview 
 
 DEL Analysis Toolkit (DEL_AnalysisToolkit_NAR.jar) is an integrated Java package for DEL data analysis. Modules included in the toolkit can be viewed using the following command:
-
 
 ```
 $ java -jar DEL_AnalysisToolkit_NAR.jar
@@ -57,3 +54,8 @@ Commands:
      project_BG      run project background sequencing Wrapper
 ```
 
+Command line options for individual modules can be viewed using the following command:
+
+```
+$ java -jar DEL_AnalysisToolkit_NAR.jar [module_name] -help
+```
