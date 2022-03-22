@@ -56,5 +56,9 @@ make sure when you type "samtools", the description of the tool is shown in the 
 > $	java -jar /path/to/your/DEL_AnalysisToolkit_NAR.jar
 
 # User manual
+DEL Analysis Toolkit (DEL_AnalysisToolkit_NAR.jar) is an integrated Java package for DEL data analysis. Modules included in the toolkit can be viewed using the following command:
+
+
+
 # FAQs (or report a bug)
 Please check the [issue](https://github.com/LiYouBioinfo/DELTA-Toolkit/issues) page before posting. 
