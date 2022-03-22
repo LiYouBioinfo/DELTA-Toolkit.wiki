@@ -11,6 +11,20 @@ Please note that DELTA toolkit is only compatible for analyzing HitGen DNA-encod
 HitGen DEL DNA tag consists of an upstream and downstream conserved region (for downstream PCR and sequencing prep) and a coding region. Below is an example of a 3-cycle DEL, with cycle-1, cycle-2, and cycle-3 codons represented in red, green and blue, respectively. The library codon is ligated after cycle-3 codon. A single stranded Unique Molecule Identifier region is also included. The overhang region (2 bp) that connects the codons are omitted here.
 <img src="https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/HitGenDEL_tag.PNG" width="800" />
 
+### HitGen DEL structure file specification
+Below is an example of a HitGen DEL structure file needed for the data analysis. It is a 3-cycle DEL with a size of (3x2x2) molecules saved in a tab-delimited text file. Please note that in the last cycle, each two codons encode a same building block, therefore, there hits_index column are the same (even though their R_coordinate [codon index] are different).
+|R_coordinate|hits_index|0|libraryCodonID|CGTAAGCTA|DEL0001|Markush|conserved column|similarity coordinate|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|1|1|1|SMILES|CGATTCAGTCGA|BB1-1|SMILES|-|3|
+|2|2|1|SMILES|AGGCAAGACAT|BB1-2|SMILES|-|1|
+|3|3|1|SMILES|TAGGCTCATCT|BB1-3|SMILES|-|2|
+|1|1|2|SMILES|GAGACAATCCA|BB2-1|SMILES|-|1|
+|2|2|2|SMILES|CATCGCATAGA|BB2-2|SMILES|-|2|
+|1|1|3|SMILES|CGCTTATCACG|BB3-1|SMILES|-|2|
+|2|1|3|SMILES|AAGTGTTCTCG|BB3-1|SMILES|-|2|
+|3|2|3|SMILES|GGATGGCAATA|BB3-2|SMILES|-|1|
+|4|2|3|SMILES|GGACGGAACTT|BB3-2|SMILES|-|1|
+
 # DEL data analysis workflow 
 A detailed description about the data analysis workflow and algorithms behind the toolkit, can be found in the supplementary data ([link](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkac173/6548408#340466457)) section of the published manuscript (doi: 10.1093/nar/gkac173).
 
