@@ -68,7 +68,7 @@ $ java -jar DEL_AnalysisToolkit_NAR.jar [module_name] -help
 ```
 
 # Process the selection data using wrapper scripts (much easier to use)
-1. prep module
+1. ([prep](https://github.com/LiYouBioinfo/DELTA-Toolkit/wiki/prep))
 2. project module
 3. runScenario.sh
 
