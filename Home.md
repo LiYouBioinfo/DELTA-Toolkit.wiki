@@ -36,8 +36,8 @@ Use the following command with caution. You may want to customize the installati
 > $	yum install R
 
 ### in R, install the following packages:
->	install.packages("ggplot2");
->	install.packages("gridExtra");
+>	install.packages("ggplot2"); \
+>	install.packages("gridExtra"); \
 >	install.packages("reshape2");
 
 ### Install samtools
