@@ -59,3 +59,6 @@ Command line options for individual modules can be viewed using the following co
 ```
 $ java -jar DEL_AnalysisToolkit_NAR.jar [module_name] -help
 ```
+
+# The workflow for 
+![DEL data analysis workflow](https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/DELTA_toolkit.workflow.png)
