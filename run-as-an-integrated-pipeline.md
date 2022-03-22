@@ -123,4 +123,35 @@ grouping_outdir="-outdir ${projectSummaryRoot}/"
 
 Replace "-ctrl XXXX" to "GST@S3", if the S3 sample is the blank control for GST tag. If multiple blank samples were used, users can specify something like **GST@S1,S3**.
 
-To compare the features enriched in different samples, users can prepare a file named scenarios.txt under the demo_2022032212/Analysis/ProjectSummary_202203221201/ folder with the following information included. 
+To compare the features enriched in different samples, users can prepare a file named scenarios.txt under the **demo_2022032212/Analysis/ProjectSummary_202203221201/** folder with the following information included. This is also indicated in the **runScenario.sh** file...
+
+```
+$ less demo_2022032212/Analysis/ProjectSummary_202203221201/runScenario.sh
+###################################
+#  _________________________ 
+# |                         |
+# |    STEP 2 : scenario    |
+# |_________________________|
+#
+##### Scenario command Options ####
+##
+## sic (scenario,inequation,class) option scenarios.txt example (tab delimited): 
+## Scenario1    (S1>=4 && S2<=1 && S3<=1) || (S1>=20 && S1/S3>=10 && S1/S2>=10) Competition
+## Scenario2    (S1>=4 && S2>=4 && S3<=1) || (S1>=20 && S1/S3>=10 && S2>=20)    Allosteric
+## Use the same scenario.txt files as shown under the "STEP 0" section. 
+scenario_sic="-sic ${projectSummaryRoot}/scenarios.txt"
+scenario_f="-f ${projectSummaryRoot}/demo_PolyO_Distribution.txt" ## default ProjectSummary_XXXXXXXXXX/HGPXXXX_SXXXXXX-X_PolyO_Distribution.txt
+scenario_g="-g ${projectSummaryRoot}/Groups/samples_in_group.txt" ## default ProjectSummary_XXXXXXXXXX/Groups/samples_in_group.txt, generated from "grouping" command
+```
+
+For this example, we can write the following information into the sic (scenario,inequation,class) file.
+```
+$ vim demo_2022032212/Analysis/ProjectSummary_202203221201/scenarios.txt
+Scenario1       (S1>=4 && S3<=1) || (S1>=10 && S1/S3>=10)       Binder
+```
+Scenario1 adds a label (scenario1) for any features with a PolyO score (please refer to the NAR paper for more information) >= 4 in the Sample1 but not in Sample 3 (<=1), or if the features are enriched ten times more when compared to the S3. 
+
+Once down, run runScenario.sh file to generate all required files, including DataWarrior files for downstream visualization.
+```
+$ sh demo_2022032212/Analysis/ProjectSummary_202203221201/runScenario.sh
+```
