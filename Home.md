@@ -18,13 +18,16 @@ Or click the link below for the email template:
 <a href="mailto:you.li@hitgen.com?subject=[DELTA]%20Requesting%20a%20copy%20of%20DELTA%20toolkit.&body=Name:%0d%0aCompany/Institute">Requesting for a copy of DELTA toolkit</a>
 
 # DELTA toolkit installation and prerequisite
+list of dependencies
+* cutadapt
+* java jdk (or jre) v1.8 or above
+* R (with ggplot2, gridExtra and reshape2)
+* samtools
 
-Install pip if not have
-$	curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-$	python get-pip.py
-
-Install latest cutadapt
-$	pip install --user --upgrade cutadapt
+Install cutadapt via pip
+> $	curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+> $	python get-pip.py
+> $	pip install --user --upgrade cutadapt
 
 Install java JDK1.8 (Use the following command with caution. You may want to customize the installation.)
 $	yum install java-1.8.0-openjdk* -y
