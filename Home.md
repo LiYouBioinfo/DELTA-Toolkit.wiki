@@ -1,5 +1,12 @@
 Welcome to the DELTA toolkit wiki!
 
+# DEL data analysis workflow 
+A detailed description about the data analysis workflow and algorithms behind the toolkit, can be found in the supplementary data ([link](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkac173/6548408#340466457)) section of the published manuscript (doi: 10.1093/nar/gkac173).
+
+The modules can be processed individually for each selection sample (builder -> cutadapt -> decoder -> molcal -> polyo -> grouping -> scenario -> dwcube -> dwcut -> dwdist), or processed in a parallel-fashion using wrapper script (prep -> project -> runScenario.sh). See below for an overview of the complete workflow.
+
+![DEL data analysis workflow](https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/DELTA_toolkit.workflow.png)
+
 # Package overview 
 
 DEL Analysis Toolkit (DEL_AnalysisToolkit_NAR.jar) is an integrated Java package for DEL data analysis. Modules included in the toolkit can be viewed using the following command:
@@ -60,5 +67,3 @@ Command line options for individual modules can be viewed using the following co
 $ java -jar DEL_AnalysisToolkit_NAR.jar [module_name] -help
 ```
 
-# The workflow for 
-![DEL data analysis workflow](https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/DELTA_toolkit.workflow.png)
