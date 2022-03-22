@@ -4,7 +4,7 @@ Users are recommended to process their data using this three-step command lines 
 
 ### Prepare sample files
 
-The FastQ samples (*.fastq) for each DEL sample should be put inside each folder. A file that lists the **[S]**ample ID, sample **[P]**ath, and sample **[A]**bbreviation should be created in a tab-delimited text file (namely spa file). An example is shown below...
+The FastQ samples (*.fastq) for each DEL sample should be put inside each folder. A file that lists the [**S**]ample ID, sample [**P**]ath, and sample [**A**]bbreviation should be created in a tab-delimited text file (namely spa file). An example is shown below...
 
 ```
 $ cat demo.spapb
