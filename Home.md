@@ -28,12 +28,11 @@ Install cutadapt via pip
 > $	pip install --user --upgrade cutadapt
 
 Install java JDK1.8 (Use the following command with caution. You may want to customize the installation.)
-$	yum install java-1.8.0-openjdk* -y
-
+> $	yum install java-1.8.0-openjdk* -y
 
 Install R version 3.4.1 or higher
-$	yum install epel-release
-$	yum install R
+> $	yum install epel-release
+> $	yum install R
 
 in R, install the following packages:
 # "ggplot" as the package name was working fine. However, it seems to be replaced with ggplot2 in the latest repository
