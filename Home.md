@@ -2,7 +2,7 @@ Welcome to the DELTA-Toolkit wiki!
 
 # Requesting a copy of DELTA toolkit
 
-Please send an email to you.li at hitgen.com with the following information to request a copy of the toolkit. Failed to include the correct information may lead to delayed response.
+Please send an email to **you.li at hitgen.com** with the following information to request a copy of the toolkit. Failed to include the correct information may lead to delayed response.
 
 An example email should be like...
 
@@ -52,9 +52,9 @@ Use the following command with caution. You may want to customize the installati
 make sure when you type "samtools", the description of the tool is shown in the terminal.
 
 ## Deploy DEL_AnalysisToolkit_NAR.jar
-DEL_AnalysisToolkit_NAR.jar is a compiled executable jar file that requires no installation. Simply put the jar file in your local directory and invoke the toolkit by using the following command:
+**DEL_AnalysisToolkit_NAR.jar** is a compiled executable jar file that requires no installation. Simply put the jar file in your local directory and invoke the toolkit by using the following command:
 > $	java -jar /path/to/your/DEL_AnalysisToolkit_NAR.jar
 
 # User manual
 # FAQs (or report a bug)
-Please check the issue page before posting. https://github.com/LiYouBioinfo/DELTA-Toolkit/issues
+Please check the [issue](https://github.com/LiYouBioinfo/DELTA-Toolkit/issues) page before posting. 
