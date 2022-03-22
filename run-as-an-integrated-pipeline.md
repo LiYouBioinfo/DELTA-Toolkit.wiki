@@ -96,3 +96,6 @@ The information given in the standard output indicates the running status for ea
 indicates that on 2022/03/22 16:38:03, one of the sample changed its status so that Sample 1 (changed from **2R**1D2D to **2D**1D2D) is currently running step 2 (decoder), Sample 2 (2D**1D**2D) just finished running step 1 (cutadapt), and Sample 3 (2D1D**2D**) finished running step 2 (decoder). Then on 16:38:18, Sample 2 changed its status from Step 1 to Step 2 (1D -> 2R). The status can be "R" for running, "D" for done, and "T" for terminated with error. 
 
 # Run runScenario.sh
+
+runScenario.sh is created when the **project** module is processed. 
+
