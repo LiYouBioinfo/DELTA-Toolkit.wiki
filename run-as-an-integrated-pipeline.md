@@ -122,3 +122,5 @@ grouping_outdir="-outdir ${projectSummaryRoot}/"
 ```
 
 Replace "-ctrl XXXX" to "GST@S3", if the S3 sample is the blank control for GST tag. If multiple blank samples were used, users can specify something like **GST@S1,S3**.
+
+To compare the features enriched in different samples, users can prepare a file named scenarios.txt under the demo_2022032212/Analysis/ProjectSummary_202203221201/ folder with the following information included. 
