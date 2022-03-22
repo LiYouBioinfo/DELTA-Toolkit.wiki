@@ -19,10 +19,10 @@ Or click the link below for the email template:
 
 # DELTA toolkit installation and prerequisite
 List of dependencies
-* [cutadapt](https://cutadapt.readthedocs.io/en/stable/){:target="_blank"}
-* [java jdk (or jre) v1.8 or above](https://www.oracle.com/java/technologies/downloads/){:target="_blank"}
-* [R (with ggplot2, gridExtra and reshape2)](https://www.r-project.org/){:target="_blank"}
-* [samtools](http://www.htslib.org/){:target="_blank"}
+* [cutadapt](https://cutadapt.readthedocs.io/en/stable/)
+* [java jdk (or jre) v1.8 or above](https://www.oracle.com/java/technologies/downloads/)
+* [R (with ggplot2, gridExtra and reshape2)](https://www.r-project.org/)
+* [samtools](http://www.htslib.org/)
 
 Install cutadapt via pip
 > $	pip install --user --upgrade cutadapt
