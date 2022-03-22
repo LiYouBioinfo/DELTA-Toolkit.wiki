@@ -19,14 +19,12 @@ Or click the link below for the email template:
 
 # DELTA toolkit installation and prerequisite
 list of dependencies
-* cutadapt
+* cutadapt 
 * java jdk (or jre) v1.8 or above
 * R (with ggplot2, gridExtra and reshape2)
 * samtools
 
 Install cutadapt via pip
-> $	curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-> $	python get-pip.py
 > $	pip install --user --upgrade cutadapt
 
 Install java JDK1.8 (Use the following command with caution. You may want to customize the installation.)
