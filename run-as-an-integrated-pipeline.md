@@ -1,4 +1,4 @@
 # Preparing the input files
-# run prep module
-# run project module
-# run runScenario.sh
+# Run prep module
+# Run project module
+# Run runScenario.sh
