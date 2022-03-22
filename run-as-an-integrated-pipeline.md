@@ -12,11 +12,11 @@ Sample3   /path/to/sample3/fastq/   S3
 ```
 
 ### Prepare DEL structure files
-Prepare two files that contain the list of DEL structure files (preferrably the absolute path). For more information about the DEL structure file, please refer to this [section](https://github.com/LiYouBioinfo/DELTA-Toolkit/wiki#hitgen-del-structure-file-specification).
+Prepare two files inside one of the fastq folders (e.g., /path/to/sample1/fastq/) that contain the list of DEL structure files (preferrably the absolute path). For more information about the DEL structure file, please refer to this [section](https://github.com/LiYouBioinfo/DELTA-Toolkit/wiki#hitgen-del-structure-file-specification).
 
 An example file for that is...
 ```
-$ cat librarylist.txt
+$ cat /path/to/sample1/fastq/librarylist.txt
 /path/to/DEL0001.txt
 /path/to/DEL0002.txt
 /path/to/DEL0003.txt
@@ -25,7 +25,7 @@ $ cat librarylist.txt
 
 and another file indicating the use of batch codons (default off, as shown below).
 ```
-$ cat librarylist.txt
+$ cat /path/to/sample1/fastq/librarylist.txt
 0
 0
 0
