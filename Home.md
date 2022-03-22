@@ -3,7 +3,7 @@ Welcome to the DELTA toolkit wiki!
 # DEL data analysis workflow 
 A detailed description about the data analysis workflow and algorithms behind the toolkit, can be found in the supplementary data ([link](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkac173/6548408#340466457)) section of the published manuscript (doi: 10.1093/nar/gkac173).
 
-The modules can be processed individually for each selection sample (builder -> cutadapt -> decoder -> molcal -> polyo -> grouping -> scenario -> dwcube -> dwcut -> dwdist), or processed in a parallel-fashion using wrapper script (prep -> project -> runScenario.sh). See below for an overview of the complete workflow.
+The DEL selection data can be proceed using the following modules in a linear fashion for each sample (builder -> cutadapt -> decoder -> molcal -> polyo -> grouping -> scenario -> dwcube -> dwcut -> dwdist), or be processed in a parallel-fashion using wrapper script (prep -> project -> runScenario.sh). See below for an overview of the complete workflow.
 
 ![DEL data analysis workflow](https://raw.githubusercontent.com/LiYouBioinfo/DELTA-Toolkit/main/DELTA_toolkit.workflow.png)
 
