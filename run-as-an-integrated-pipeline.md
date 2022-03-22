@@ -97,5 +97,28 @@ indicates that on 2022/03/22 16:38:03, one of the sample changed its status so t
 
 # Run runScenario.sh
 
-runScenario.sh is created when the **project** module is processed. 
+runScenario.sh is created when the **project** module is processed. Users need to indicate the blank control sample for more efficient filtering of matrix binders. This can be down by editing the STEP 1 session in the runScenario.sh file
 
+```
+$ vi demo_2022032212/Analysis/ProjectSummary_202203221201/runScenario.sh
+###################################
+#  _________________________ 
+# |                         |
+# |    STEP 1 : grouping    |
+# |_________________________|
+#
+#### Grouping command Options #####
+##
+##      Modify XXXX accordingly. E.g., GST@S3
+##               |_____ 
+##                     |
+##                     |
+##                    \|/
+##                     v
+grouping_ctrl="-ctrl XXXX" ## 
+grouping_G="-G S1:S2:S3"
+grouping_S="-S /data3/youli_test/DELTA_toolkit_manual/workshop_NAR/demo_2022032212/Analysis/Sample1_out/:/data3/youli_test/DELTA_toolkit_manual/workshop_NAR/demo_2022032212/Analysis/Sample2_out/:/data3/youli_test/DELTA_toolkit_manual/workshop_NAR/demo_2022032212/Analysis/Sample3_out/"
+grouping_outdir="-outdir ${projectSummaryRoot}/"
+```
+
+Replace "-ctrl XXXX" to "GST@S3", if the S3 sample is the blank control for GST tag. If multiple blank samples were used, users can specify something like **GST@S1,S3**.
