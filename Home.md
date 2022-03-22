@@ -18,7 +18,7 @@ Or click the link below for the email template:
 <a href="mailto:you.li@hitgen.com?subject=[DELTA]%20Requesting%20a%20copy%20of%20DELTA%20toolkit.&body=Name:%0d%0aCompany/Institute">Requesting for a copy of DELTA toolkit</a>
 
 # DELTA toolkit installation and prerequisite
-List of dependencies
+### List of dependencies
 * [cutadapt](https://cutadapt.readthedocs.io/en/stable/)
 * [java jdk (or jre) v1.8 or above](https://www.oracle.com/java/technologies/downloads/)
 * [R (with ggplot2, gridExtra and reshape2)](https://www.r-project.org/)
@@ -49,6 +49,10 @@ Install samtools
 > $	export PATH=/where/to/install/bin:$PATH
 
 make sure when you type "samtools", the description of the tool is shown in the terminal.
+
+### Deploy DEL_AnalysisToolkit_NAR.jar
+DEL_AnalysisToolkit_NAR.jar is a compiled executable jar file that requires no installation. Simply put the jar file in your local directory and invoke the toolkit by using the following command:
+> $	java -jar /path/to/your/DEL_AnalysisToolkit_NAR.jar
 
 # User manual
 # FAQs (or report a bug)
