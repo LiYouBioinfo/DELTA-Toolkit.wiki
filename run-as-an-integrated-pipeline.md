@@ -14,6 +14,10 @@ Sample3   /path/to/sample3/fastq/   S3
 ```
 
 ### Prepare DEL structure files
+
+The DEL structure files that come with the OpenDEL kit is not directly compatible with DELTA toolkit. Therefore, a script that converts the files to DELTA toolkit compatible version is included. 
+
+
 Prepare two files inside one of the fastq folders (e.g., /path/to/sample1/fastq/) that contain the list of DEL structure files (preferrably the absolute path). For more information about the DEL structure file, please refer to this [section](https://github.com/LiYouBioinfo/DELTA-Toolkit/wiki#hitgen-del-structure-file-specification).
 
 An example file for that is...
