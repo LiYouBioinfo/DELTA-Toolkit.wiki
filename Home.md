@@ -78,6 +78,8 @@ Commands:
      conc            concatenate enumerated features and featureCpds files into one file
 
   -- Optional methods
+   - OpenDEL related
+     convopendel     Convert the library structure files from OpenDEL kit to DELTA toolkit compatible version.
    - Kmer profile analysis
      bfeature        A wrapper script that process UMI profiling for all samples
      noiseumi        Analysis UMI region from noise background.
