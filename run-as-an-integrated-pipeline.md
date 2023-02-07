@@ -17,8 +17,19 @@ Sample3   /path/to/sample3/fastq/   S3
 
 The DEL structure files that come with the OpenDEL kit is not directly compatible with DELTA toolkit. Therefore, a script that converts the files to DELTA toolkit compatible version is included. 
 
-====== For OpenDEL Users Only ======
+>>>>>>>>>> For OpenDEL Users Only
+Prepare a text file that contains the full paths of all OpenDEL structure files. Run **convopendel** module with the following command.
+```
+$ java -jar DEL_AnalysisToolkit_NAR.jar convopendel
+usage: convopendel [-f <arg>] [-help] [-outdir <arg>]
+ -f <arg>        The file list of all OpenDEL structure files.
+ -help           print this message
+ -outdir <arg>   The name of the output folder.
+```
 
+Specify the text file to -f option and the name of an output directory to -outdir option. After running this command, the output directory will contain all compatible DEL structure files for DELTA toolkit, along with the librarylist.txt and librarylist.expID.txt. Users need to copy these two files to one of the sample fastq file directory. See the following section for more details.
+
+<<<<<<<<<< End
 
 Prepare two files inside one of the fastq folders (e.g., /path/to/sample1/fastq/) that contain the list of DEL structure files (preferrably the absolute path). For more information about the DEL structure file, please refer to this [section](https://github.com/LiYouBioinfo/DELTA-Toolkit/wiki#hitgen-del-structure-file-specification).
 
